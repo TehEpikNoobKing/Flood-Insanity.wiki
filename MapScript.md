@@ -1,7 +1,7 @@
-**_MapScript** is how maps can be transformed and modified in more advanced ways, such as moving parts, changing Liquid states, and more. This can be paired with **_LocalScript**, which is run on the client.
+**_MapScript** is how maps can be transformed and modified in more advanced ways, such as moving parts, changing [Liquid](Liquids) states, and more. This can be paired with **_LocalScript**, which is run on the client.
 
 # Lib
-**Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit](url).
+**Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit]().
 
 ## Lib.Map
 The **model** of the map, allowing for easy access to **contents**.
@@ -11,11 +11,47 @@ The **model** of the map, allowing for easy access to **contents**.
 <br><sub>This sets the part named Part1 inside the map model to have a size of 30x30x30 studs.</sub>
 
 ## Lib.ButtonFuncs
-An array of functions that activate when the corresponding [Button](url) is pressed.
+An array of functions that activate when the corresponding [Button](Buttons) is pressed.
 
 **Example:**
 `Lib.ButtonFuncs[3] = function(players)`
 <br><sub>This function will run when _Button3 is pressed.</sub>
 
 # Lib.Script
-A module that contains every essential for map makers. 
+A **module** that contains every essential for map makers. Any parameters are in order.
+
+## .MoveLiquid()
+**Translates** the given part. Works for **any** part, despite the name.
+
+### Parameters
+- `liquid:BasePart`: The part to translate. _Required._
+- `translation:Vector3`: How much to translate by. _Required._
+- `time:number`: The duration until the translation is complete. _Defaults_ to 1s.
+- `local:boolean`: Chooses if to use the part's local axis, or the global axis for translation. _Defaults to false._
+
+**Example:**
+`Lib.Script.MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)`
+<br><sub>This moves Part1 20 studs on the Y axis in 2 seconds (10 studs/s) on the global axis.</sub>
+
+## .SetLiquidState()
+Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
+
+### Parameters
+- `liquid:BasePart`: The liquid for the state to change. _Required._
+- 'state:string`: The state to change it to. Either the examples above, or defaults to water. _Defaults to water._
+- `color:Color3`: A custom color to make the part, rather than the default blue, green, or red. Can be set to 'nil' for defaults. _Defaults to nil._
+- `transition:number`: The time it takes for the state and color to fully change. `Defaults to 1s.`
+
+**Example:**
+`Lib.Script.SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)`
+<br><sub>This will set _Liquid1's state to lava, with the default red color in 2 seconds.</sub>
+
+## .CinematicMode()
+Toggles the cinematic bars for all alive players.
+
+### Parameters
+- `toggle:boolean`: Obvious, yeah? _Defaults to true._
+
+**Example:**
+`Lib.Script.CinematicMode(true)`
+<br><sub>Enables the cinematic mode.</sub>
