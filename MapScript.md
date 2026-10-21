@@ -1,7 +1,7 @@
 **_MapScript** is how maps can be transformed and modified in more advanced ways, such as moving parts, changing [Liquid](Liquids) states, and more. This can be paired with **_LocalScript**, which is run on the client.
 
 # Lib
-**Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit](). This is usually accessed by `workspace.GetLib:Invoke()`
+**Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit](). This is usually accessed by `workspace.GetLib:Invoke()` (**_MapScript**) or `workspace.GetRLib:InvokeServer()` (**_LocalScript**)
 
 ## Lib.Map
 The **model** of the map, allowing for easy access to **contents**.
@@ -21,6 +21,7 @@ An array of functions that activate when the corresponding [Button](Buttons) is 
 A **module** that contains every essential for map makers. Any parameters are in order.
 
 ## :MoveLiquid()
+[Server Only]
 **Translates** the given part. Works for **any** part, despite the name.
 
 ### Parameters
