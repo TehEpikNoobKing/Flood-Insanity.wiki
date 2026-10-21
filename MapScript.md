@@ -24,9 +24,9 @@ A **module** that contains every essential for map makers. Any parameters are in
 **Translates** the given part. Works for **any** part, despite the name.
 
 ### Parameters
-- `liquid:BasePart`: The part to translate. _(Required)_
-- `translation:Vector3`: How much to translate by. _(Required)_
-- `time:number`: The duration until the translation is complete. _(Default: 1s)_
+- `liquid:BasePart` - The part to translate. _(Required)_
+- `translation:Vector3` - How much to translate by. _(Required)_
+- `time:number` - The duration until the translation is complete. _(Default: 1s)_
 - `local:boolean` - Chooses if to use the part's local axis, or the global axis for translation. _(Default: false)_
 
 **Example:**
@@ -50,7 +50,7 @@ Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 Toggles the cinematic bars for all alive players.
 
 ### Parameters
-- `toggle:boolean`: Obvious, yeah? _(Default: true)_
+- `toggle:boolean` - Obvious, yeah? _(Default: true)_
 
 **Example:**
 `Lib.Script.CinematicMode(true)`
