@@ -1,16 +1,20 @@
-**_MapScript** controls everything that happens inside the map. Including moving parts, advanced button functions, and more.
-
-There can also be **_LocalMapScript** which can be for special effects and other client sided events.
+**_MapScript** is how maps can be transformed and modified in more advanced ways, such as moving parts, changing Liquid states, and more. This can be paired with **_LocalScript**, which is run on the client.
 
 # Lib
-The main library essential for any map script. Includes **Lib.Map**, **Lib.Script**, and **Lib.ButtonFuncs**.
+**Lib** is the main prefix that accesses the general library in any MapScript. This should be included in the MapScript inside the map kit.
 
-## Map
-The map model in the game. Pretty obvious, huh?
+## Lib.Map
+The model of the map, allowing for easy access to contents.
 
-## Script
-Has basic functions that scripters can use, in more detail below.
+**Example:**
+`Lib.Map.Part1.Size = Vector3.new(30, 30, 30)`
+-# This sets the part named Part1 inside the map model to have a size of 30x30x30 studs.
 
-## ButtonFuncs
-Allows for routined functions that are connected when a button is pressed in the map.
-`Lib.ButtonFuncs[(ButtonNumber)] = function()`
+## Lib.ButtonFuncs
+An array of functions that activate when the corresponding Button is pressed.
+
+**Example:**
+```Lib.ButtonFuncs[3] = function(players)
+    Lib.Map.Part1.Color = Color3.new(1, 1, 0)
+end
+```
