@@ -21,7 +21,6 @@ An array of functions that activate when the corresponding [Button](Buttons) is 
 A **module** that contains every essential for map makers. Any parameters are in order.
 
 ## :MoveLiquid()
-[Server Only]
 **Translates** the given part. Works for **any** part, despite the name.
 
 ### Parameters
