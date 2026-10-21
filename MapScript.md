@@ -1,7 +1,7 @@
 **_MapScript** is how maps can be transformed and modified in more advanced ways, such as moving parts, changing [Liquid](Liquids) states, and more. This can be paired with **_LocalScript**, which is run on the client.
 
 # Lib
-**Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit]().
+**Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit](). This is usually accessed by `workspace.GetLib:Invoke()`
 
 ## Lib.Map
 The **model** of the map, allowing for easy access to **contents**.
@@ -40,7 +40,7 @@ Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 - `liquid:BasePart` - The liquid for the state to change. _(Required)_
 - `state:string` - The state to change it to. Either the examples above, or defaults to water. _(Default: water)_
 - `color:Color3` - A custom color to make the part, rather than the default blue, green, or red. Can be set to 'nil' for defaults. _(Default: nil)_
-- `transition:number` - The time it takes for the state and color to fully change. `(Default: 1s)`
+- `transition:number` - The time it takes for the state and color to fully change. _(Default: 1s)_
 
 **Example:**
 `Lib.Script:SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)`
