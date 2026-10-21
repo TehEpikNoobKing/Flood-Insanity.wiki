@@ -1,5 +1,4 @@
-![Flood Insanity Logo]
-(https://raw.githubusercontent.com/TehEpikNoobKing/Flood-Insanity/refs/heads/main/IMG_1361.png)
+![Flood Insanity Logo](https://raw.githubusercontent.com/TehEpikNoobKing/Flood-Insanity/refs/heads/main/IMG_1361.png)
 Welcome to the **Flood Insanity** documentation.
 
 # Essential Links
