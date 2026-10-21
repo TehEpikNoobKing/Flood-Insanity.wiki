@@ -24,10 +24,10 @@ A **module** that contains every essential for map makers. Any parameters are in
 **Translates** the given part. Works for **any** part, despite the name.
 
 ### Parameters
-- `liquid:BasePart`: The part to translate. _Required._
-- `translation:Vector3`: How much to translate by. _Required._
-- `time:number`: The duration until the translation is complete. _Defaults_ to 1s.
-- `local:boolean`: Chooses if to use the part's local axis, or the global axis for translation. _Defaults to false._
+- `liquid:BasePart`: The part to translate. _(Required)_
+- `translation:Vector3`: How much to translate by. _(Required)_
+- `time:number`: The duration until the translation is complete. _(Default: 1s)_
+- `local:boolean` - Chooses if to use the part's local axis, or the global axis for translation. _(Default: false)_
 
 **Example:**
 `Lib.Script.MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)`
@@ -37,10 +37,10 @@ A **module** that contains every essential for map makers. Any parameters are in
 Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 
 ### Parameters
-- `liquid:BasePart`: The liquid for the state to change. _Required._
-- 'state:string`: The state to change it to. Either the examples above, or defaults to water. _Defaults to water._
-- `color:Color3`: A custom color to make the part, rather than the default blue, green, or red. Can be set to 'nil' for defaults. _Defaults to nil._
-- `transition:number`: The time it takes for the state and color to fully change. `Defaults to 1s.`
+- `liquid:BasePart` - The liquid for the state to change. _(Required)_
+- `state:string` - The state to change it to. Either the examples above, or defaults to water. _(Default: water)_
+- `color:Color3` - A custom color to make the part, rather than the default blue, green, or red. Can be set to 'nil' for defaults. _(Default: nil)_
+- `transition:number` - The time it takes for the state and color to fully change. `(Default: 1s)`
 
 **Example:**
 `Lib.Script.SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)`
@@ -50,7 +50,7 @@ Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 Toggles the cinematic bars for all alive players.
 
 ### Parameters
-- `toggle:boolean`: Obvious, yeah? _Defaults to true._
+- `toggle:boolean`: Obvious, yeah? _(Default: true)_
 
 **Example:**
 `Lib.Script.CinematicMode(true)`
