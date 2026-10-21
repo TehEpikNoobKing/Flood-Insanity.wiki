@@ -80,13 +80,13 @@ Instantly ends the round.
 Returns an array consisting of all players that are alive.
 
 ### Returns
-- `array` - The list of players
+- `{Player}` - The list of players
 
 ## :GetLiquids()
 Returns an array consisting of all Liquids in a map.
 
 ### Returns
-- `array` - The list of Liquids
+- `{BasePart}` - The list of Liquids
 
 ## :IsButtonActivated()
 Returns if the button with the given ID is activated.
