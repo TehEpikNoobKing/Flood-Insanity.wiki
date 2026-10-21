@@ -47,7 +47,7 @@ Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 <br><sub>This will set _Liquid1's state to lava, with the default red color in 2 seconds.</sub>
 
 ## .CinematicMode()
-Toggles the cinematic bars for all alive players.
+Toggles the **cinematic bars** for all alive players.
 
 ### Parameters
 - `toggle:boolean` - Obvious, yeah? _(Default: true)_
@@ -55,3 +55,17 @@ Toggles the cinematic bars for all alive players.
 **Example:**
 `Lib.Script.CinematicMode(true)`
 <br><sub>Enables the cinematic mode.</sub>
+
+## .Alert()
+Sends an **Alert** to the selected players.
+
+### Parameters
+- `targets:array` - The targets of the alert. Can be set to "all" to send the alert to all alive players.
+- `text:string` - The text to display. _(Default: "this is a message.")_
+- `color:Color3` - The color of the alert. _(Default: 255, 255, 255)_
+- `lifetime:number` - The time the alert is visible on screen. _(Default: 3s)_
+- `lifeBar:boolean` - Toggles if the life bar is displayed on the alert. _(Default: false)_
+
+**Example:**
+`Lib.Script.Alert("all", "Hello World!", Color3.new(1, 0, 0), 5, true)`
+<br><sub>This sends an alert to all alive players that says "Hello World!" in a red font for 5 seconds, having a life bar.</sub>
