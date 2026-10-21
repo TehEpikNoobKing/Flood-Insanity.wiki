@@ -8,12 +8,12 @@ The model of the map, allowing for easy access to contents.
 
 **Example:**
 `Lib.Map.Part1.Size = Vector3.new(30, 30, 30)`
-<sub>This sets the part named Part1 inside the map model to have a size of 30x30x30 studs.</sub>
+<br><sub>This sets the part named Part1 inside the map model to have a size of 30x30x30 studs.</sub>
 
 ## Lib.ButtonFuncs
 An array of functions that activate when the corresponding Button is pressed.
 
 **Example:**
-```Lib.ButtonFuncs[3] = function(players)
-```
-<sub>This function will run when _Button3 is pressed.</sub>
+`Lib.ButtonFuncs[3] = function(players)
+`
+<br><sub>This function will run when _Button3 is pressed.</sub>
