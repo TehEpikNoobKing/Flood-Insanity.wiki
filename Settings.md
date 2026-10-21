@@ -19,4 +19,4 @@ Personal notes viewable in the [map test place](url) **only**. Things like updat
 Similar to **CreatorIDs**, but a list of user IDs that are _privileged_ to playtest the map, disallowing any user ID that is **not** in the list. Does not need to include any IDs listed in **CreatorIDs**.
 
 ## MaxTime
-The maximum time allocated to a map. There is no minimum or maximum value. Try to aim for how long it takes **you** to complete the map _+10-20s_, depending on the difficulty and skill level required.
+The maximum time allocated to a map. There is no minimum or maximum value. Try to aim for how long it takes **you** to complete the map _+5-20s_, depending on the difficulty and skill level required.
