@@ -20,7 +20,7 @@ An array of functions that activate when the corresponding [Button](Buttons) is 
 # Lib.Script
 A **module** that contains every essential for map makers. Any parameters are in order.
 
-## .MoveLiquid()
+## :MoveLiquid()
 **Translates** the given part. Works for **any** part, despite the name.
 
 ### Parameters
@@ -30,10 +30,10 @@ A **module** that contains every essential for map makers. Any parameters are in
 - `local:boolean` - Chooses if to use the part's local axis, or the global axis for translation. _(Default: false)_
 
 **Example:**
-`Lib.Script.MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)`
+`Lib.Script:MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)`
 <br><sub>This moves Part1 20 studs on the Y axis in 2 seconds (10 studs/s) on the global axis.</sub>
 
-## .SetLiquidState()
+## :SetLiquidState()
 Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 
 ### Parameters
@@ -43,20 +43,20 @@ Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 - `transition:number` - The time it takes for the state and color to fully change. `(Default: 1s)`
 
 **Example:**
-`Lib.Script.SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)`
+`Lib.Script:SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)`
 <br><sub>This will set _Liquid1's state to lava, with the default red color in 2 seconds.</sub>
 
-## .CinematicMode()
+## :CinematicMode()
 Toggles the **cinematic bars** for all alive players.
 
 ### Parameters
 - `toggle:boolean` - Obvious, yeah? _(Default: true)_
 
 **Example:**
-`Lib.Script.CinematicMode(true)`
+`Lib.Script:CinematicMode(true)`
 <br><sub>Enables the cinematic mode.</sub>
 
-## .Alert()
+## :Alert()
 Sends an **Alert** to the selected players.
 
 ### Parameters
@@ -67,5 +67,23 @@ Sends an **Alert** to the selected players.
 - `lifeBar:boolean` - Toggles if the life bar is displayed on the alert. _(Default: false)_
 
 **Example:**
-`Lib.Script.Alert("all", "Hello World!", Color3.new(1, 0, 0), 5, true)`
+`Lib.Script:Alert("all", "Hello World!", Color3.new(1, 0, 0), 5, true)`
 <br><sub>This sends an alert to all alive players that says "Hello World!" in a red font for 5 seconds, having a life bar.</sub>
+
+## :GetAlive()
+Returns an array consisting of all players that are alive.
+
+### Returns
+- `array` - The list of players
+
+## :GetLiquids()
+Returns an array consisting of all Liquids in a map.
+
+### Returns
+- `array` - The list of Liquids
+
+## :IsButtonActivated()
+Returns if the button with the given ID is activated.
+
+### Returns
+- `boolean` - The button is activated.
