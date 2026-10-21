@@ -4,7 +4,7 @@ The **Settings** folder contains all the basic information in the map using attr
 An attribute that contains the **name** of the map that is displayed on _the loading screen_ and on the _voting menu_.
 
 ## Thumbnail
-The thumbnail **image** that will be displayed in the _loading screen and voting menu_. Can be replaced with [ThumbnailCamera](url) for the loading screen.
+The thumbnail **image** that will be displayed in the _loading screen and voting menu_. Can be replaced with [ThumbnailCamera](Settings/ThumbnailCamera) for the loading screen.
 
 ## CreatorIDs
 A list of creator user IDs separated by a comma. _**MUST**_ only contain integers, and commas, or the map will be denied.
