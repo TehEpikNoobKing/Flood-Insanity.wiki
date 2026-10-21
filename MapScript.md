@@ -17,7 +17,7 @@ An array of functions that activate when the corresponding [Button](Buttons) is 
 `Lib.ButtonFuncs[3] = function(players)`
 <br><sub>This function will run when _Button3 is pressed.</sub>
 
-# Lib.Script
+# Lib.Script (Methods)
 A **module** that contains every essential for map makers. Any parameters are in order.
 
 ## :MoveLiquid()
@@ -70,6 +70,12 @@ Sends an **Alert** to the selected players.
 `Lib.Script:Alert("all", "Hello World!", Color3.new(1, 0, 0), 5, true)`
 <br><sub>This sends an alert to all alive players that says "Hello World!" in a red font for 5 seconds, having a life bar.</sub>
 
+## :End()
+Instantly ends the round.
+
+### Parameters
+- `survive:boolean` - Toggles if the round ending should count as 'survivals'.
+
 ## :GetAlive()
 Returns an array consisting of all players that are alive.
 
@@ -87,3 +93,14 @@ Returns if the button with the given ID is activated.
 
 ### Returns
 - `boolean` - The button is activated.
+
+# Lib.Script (Events)
+
+## .OnEnded
+Fires when the round ends, either from death or survival.
+
+## .OnSurvive
+Fires when a player survives the map.
+
+### Returns
+- `Player` - The player object who has survived.
