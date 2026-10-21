@@ -1,3 +1,5 @@
 Welcome to the **Flood Insanity** documentation.
 
-Follow the [basic tutorial](url), or find a specific object you need.
+Click on the essential objects below, or find a specific object you need on the side bar.
+
+* [Settings](url)
