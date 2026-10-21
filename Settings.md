@@ -1,7 +1,7 @@
 The **Settings** folder contains all the basic information in the map. The attributes that are required are **MapName**, **Thumbnail**, **CreatorIDs**, and **Difficulty**.
 
 ## MapName
-An attribute that contains the **name** of the map that is displayed on _the loading screen_ and on the `voting menu`.
+An attribute that contains the **name** of the map that is displayed on _the loading screen_ and on the _voting menu_.
 
 ## Thumbnail
 The thumbnail **image** that will be displayed in the _loading screen and voting menu_. Can be replaced with [ThumbnailCamera](url) for the loading screen.
