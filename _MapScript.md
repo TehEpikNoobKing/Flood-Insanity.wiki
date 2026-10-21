@@ -14,5 +14,6 @@ The model of the map, allowing for easy access to contents.
 An array of functions that activate when the corresponding Button is pressed.
 
 **Example:**
-```Lib.ButtonFuncs[3] = function(players)<br>   Lib.Map.Part1.Color = Color3.new(1, 1, 0)<br>end
+```Lib.ButtonFuncs[3] = function(players)
 ```
+<sub>This function will run when _Button3 is pressed.</sub>
