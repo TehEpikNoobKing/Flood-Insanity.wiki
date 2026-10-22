@@ -10,7 +10,7 @@ The **model** of the map, allowing for easy access to **contents**.
 ```
 Lib.Map.Part1.Size = Vector3.new(30, 30, 30)
 ```
-<sub>This sets the part named Part1 inside the map model to have a size of 30x30x30 studs.</sub>
+<sub>This sets the part named `Part1` inside the map model to have a size of 30x30x30 studs.</sub>
 
 ## Lib.ButtonFuncs
 An array of functions that activate when the corresponding [Button](Buttons) is pressed.
@@ -21,7 +21,7 @@ Lib.ButtonFuncs[3] = function(players)
     Lib.Map.Part1.Color = Color3.new(1, 1, 0)
 end
 ```
-<sub>This function will set Part1's color to yellow when _Button3 is pressed.</sub>
+<sub>This function will set `Part1's` color to yellow when `_Button3` is pressed.</sub>
 
 # Lib.Script (Methods)
 A **module** that contains every essential for map makers. Any parameters are in order.
@@ -39,7 +39,7 @@ A **module** that contains every essential for map makers. Any parameters are in
 ```
 Lib.Script:MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)
 ```
-<sub>This moves Part1 20 studs on the Y axis in 2 seconds (10 studs/s) on the global axis.</sub>
+<sub>This moves `Part1` 20 studs on the Y axis in 2 seconds _(10 studs/s)_ on the global axis.</sub>
 
 ## :SetLiquidState()
 Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
@@ -54,7 +54,7 @@ Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 ```
 Lib.Script:SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)
 ```
-<sub>This will set _Liquid1's state to lava, with the default red color in 2 seconds.</sub>
+<sub>This will set `_Liquid1`'s state to lava, with the default red color in 2 seconds.</sub>
 
 ## :CinematicMode()
 Toggles the **cinematic bars** for all alive players.
