@@ -16,7 +16,7 @@ Toggles if a Liquid is considered as "_No Swim_". If a Liquid is in this state, 
 
 # Liquid_NoEffects
 `Attribute: boolean`<br>
-Toggles if there are **special effects** while the camera is _submerged_ in the Liquid. _(Camera swaying, blur, and the color correction.)_
+Toggles if there are no **special effects** while the camera is _submerged_ in the Liquid. _(Camera swaying, blur, and the color correction.)_
 
 # Liquid_DrainMultiplier
 `Attribute: number`<br>
