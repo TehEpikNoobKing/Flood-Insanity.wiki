@@ -34,7 +34,7 @@ Toggles if the Button is an _**explosive**_ Button. Forces the light to be **red
 Allows for a **custom** Button light color.
 
 # Interactive Tags
-**Interactives** are present functions that play when a Button is **pressed**. These are a value inside **another object** that will be affected by the Button. The # of these below values are the **Button ID**.
+**Interactives** are preset functions that play when a Button is **pressed**. These are a value inside **another object** that will be affected by the Button. The # of these below values are the **Button ID**.
 
 `_Appear`, `_Fade`, and `_Fall` will also affect the **descendants** of the parent.
 
