@@ -6,8 +6,8 @@ A player is considered _submerged_ if at least **half** of their head is inside 
 `Attribute: string`<br>
 The _state_ of the Liquid, either "**water**", "**acid**", or "**lava**". Inputting an invalid value defaults to **water**.
 
-- **Water** - 8 O<sub>2</sub>/s
-- **Acid** - 30 O<sub>2</sub>/s
+- **Water** - Drains 8 O<sub>2</sub>/s
+- **Acid** - Drains 30 O<sub>2</sub>/s
 - **Lava** - Ignores Oxygen, instantly kills.
 
 # Liquid_NoSwim
@@ -20,7 +20,7 @@ Toggles if there are no **special effects** while the camera is _submerged_ in t
 
 # Liquid_DrainMultiplier
 `Attribute: number`<br>
-A multiplier of the amount of **Oxygen drain**. For example, water with a **DrainMultiplier** of **2** will drain _16 units/s_ instead of 8.
+A multiplier of the amount of **Oxygen drain**. For example, water with a **DrainMultiplier** of **2** will drain **16 O<sub>2</sub>/s** instead of 8.
 
 # Liquid_DepthMultiplier
 `Attribute: number`<br>
