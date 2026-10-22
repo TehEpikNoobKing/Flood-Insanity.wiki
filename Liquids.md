@@ -6,9 +6,9 @@ A player is considered _submerged_ if at least **half** of their head is inside 
 `Attribute: string`<br>
 The _state_ of the Liquid, either "**water**", "**acid**", or "**lava**". Inputting an invalid value defaults to **water**.
 
-- **Water** drains a player's _Oxygen_ by **8** units a second.
-- **Acid** drains a player's _Oxygen_ by **30** units a second. Players can indicate acid through a visual on the Oxygen bar shown below.
-- **Lava** ignores a player's _Oxygen_, instantly **killing** the player.
+- **Water** - 8 O<sub>2</sub>/s
+- **Acid** - 30 O<sub>2</sub>/s
+- **Lava** - Ignores Oxygen, instantly kills.
 
 # Liquid_NoSwim
 `Attribute: boolean`<br>
