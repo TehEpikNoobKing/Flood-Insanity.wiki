@@ -48,7 +48,7 @@ The affected part(s) will be **destroyed**.
 The affected part(s) will have **Anchored** set to false, and **CanCollide** set to false as well. These get destroyed after **5** seconds.
 
 ## _Sound#
-_**[This tag MUST be a Sound object!]**_
+_**[This tag MUST be a Sound object!]**_<br>
 Plays a sound.
 
 ## _Delay
