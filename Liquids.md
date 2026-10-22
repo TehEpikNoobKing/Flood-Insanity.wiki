@@ -13,3 +13,15 @@ The _state_ of the Liquid, either "**water**", "**acid**", or "**lava**". Inputt
 # Liquid_NoSwim
 `Attribute: boolean`<br>
 Toggles if a Liquid is considered as "_No Swim_". If a Liquid is in this state, the player does **not** swim, instead being allowed to walk, jump, and use other agility freely.
+
+# Liquid_NoEffects
+`Attribute: boolean`<br>
+Toggles if there are **special effects** while the camera is _submerged_ in the Liquid. _(Camera swaying, blur, and the color correction.)_
+
+# Liquid_DrainMultiplier
+`Attribute: number`<br>
+A multiplier of the amount of **Oxygen drain**. For example, water with a **DrainMultiplier** of **2** will drain _16 units/s_ instead of 8.
+
+# Liquid_DepthMultiplier
+`Attribute: number`<br>
+Similar to **DrainMultiplier**, but instead multiplies relative on the _distance_ from the **top face** of the Liquid.
