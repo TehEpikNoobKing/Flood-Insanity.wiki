@@ -32,3 +32,24 @@ Toggles if the Button is an _**explosive**_ Button. Forces the light to be **red
 ## Button_Color
 `Attribute: Color3`<br>
 Allows for a **custom** Button light color.
+
+# Interactive Tags
+**Interactives** are present functions that play when a Button is **pressed**. These are a value inside **another object** that will be affected by the Button. The # of these below values are the **Button ID**.
+
+`_Appear`, `_Fade`, and `_Fall` will also affect the **descendants** of the parent.
+
+## _Appear#
+The affected part(s) will have the **Transparency** set to 0, and **CanCollide** true.
+
+## _Fade#
+The affected part(s) will be **destroyed**.
+
+## _Fall#
+The affected part(s) will have **Anchored** set to false, and **CanCollide** set to false as well. These get destroyed after **5** seconds.
+
+## _Sound
+_**[This tag MUST be a Sound object!]**_
+Plays a sound.
+
+## _Delay
+This can be inserted into **any** above tag. This sets an additional **delay** for when the tag will be **activated**.
