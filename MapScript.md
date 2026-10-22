@@ -7,15 +7,17 @@
 The **model** of the map, allowing for easy access to **contents**.
 
 **Example:**
-`Lib.Map.Part1.Size = Vector3.new(30, 30, 30)`
+<br>```Lib.Map.Part1.Size = Vector3.new(30, 30, 30)```
 <br><sub>This sets the part named Part1 inside the map model to have a size of 30x30x30 studs.</sub>
 
 ## Lib.ButtonFuncs
 An array of functions that activate when the corresponding [Button](Buttons) is pressed.
 
 **Example:**
-```Lib.ButtonFuncs[3] = function(players)```
-<sub>This function will run when _Button3 is pressed.</sub>
+<br>```Lib.ButtonFuncs[3] = function(players)
+    Lib.Map.Part1.Color = Color3.new(1, 1, 0)
+end```
+<sub>This function will set Part1's color to yellow when _Button3 is pressed.</sub>
 
 # Lib.Script (Methods)
 A **module** that contains every essential for map makers. Any parameters are in order.
@@ -30,7 +32,7 @@ A **module** that contains every essential for map makers. Any parameters are in
 - `local:boolean` - Chooses if to use the part's local axis, or the global axis for translation. _(Default: false)_
 
 **Example:**
-`Lib.Script:MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)`
+<br>```Lib.Script:MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)```
 <br><sub>This moves Part1 20 studs on the Y axis in 2 seconds (10 studs/s) on the global axis.</sub>
 
 ## :SetLiquidState()
