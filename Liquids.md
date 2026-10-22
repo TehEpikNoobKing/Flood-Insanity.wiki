@@ -1,4 +1,4 @@
-Liquids are parts where the player can **swim** in. Any liquid part must be prefixed with the **_Liquid** tag. Below properties of Liquids can be changed through **attributes**.
+Liquids are parts where the player can **swim** in. Any liquid part must be prefixed with the `_Liquid` tag. Below properties of Liquids can be changed through **attributes**.
 
 A player is considered _submerged_ if at least **half** of their head is inside the Liquid. _(At least 4.5 studs from the ground.)_
 
