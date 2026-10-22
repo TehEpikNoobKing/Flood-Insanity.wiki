@@ -6,18 +6,22 @@
 ## Lib.Map
 The **model** of the map, allowing for easy access to **contents**.
 
-**Example:**
-<br>```Lib.Map.Part1.Size = Vector3.new(30, 30, 30)```
+**Example:**<br>
+```
+Lib.Map.Part1.Size = Vector3.new(30, 30, 30)
+```
 <br><sub>This sets the part named Part1 inside the map model to have a size of 30x30x30 studs.</sub>
 
 ## Lib.ButtonFuncs
 An array of functions that activate when the corresponding [Button](Buttons) is pressed.
 
-**Example:**
-<br>```Lib.ButtonFuncs[3] = function(players)
+**Example:**<br>
+```
+Lib.ButtonFuncs[3] = function(players)
     Lib.Map.Part1.Color = Color3.new(1, 1, 0)
-end```
-<sub>This function will set Part1's color to yellow when _Button3 is pressed.</sub>
+end
+```
+<br><sub>This function will set Part1's color to yellow when _Button3 is pressed.</sub>
 
 # Lib.Script (Methods)
 A **module** that contains every essential for map makers. Any parameters are in order.
@@ -31,8 +35,10 @@ A **module** that contains every essential for map makers. Any parameters are in
 - `time:number` - The duration until the translation is complete. _(Default: 1s)_
 - `local:boolean` - Chooses if to use the part's local axis, or the global axis for translation. _(Default: false)_
 
-**Example:**
-<br>```Lib.Script:MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)```
+**Example:**<br>
+```
+Lib.Script:MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)
+```
 <br><sub>This moves Part1 20 studs on the Y axis in 2 seconds (10 studs/s) on the global axis.</sub>
 
 ## :SetLiquidState()
@@ -44,8 +50,10 @@ Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 - `color:Color3` - A custom color to make the part, rather than the default blue, green, or red. Can be set to 'nil' for defaults. _(Default: nil)_
 - `transition:number` - The time it takes for the state and color to fully change. _(Default: 1s)_
 
-**Example:**
-`Lib.Script:SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)`
+**Example:**<br>
+```
+Lib.Script:SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)
+```
 <br><sub>This will set _Liquid1's state to lava, with the default red color in 2 seconds.</sub>
 
 ## :CinematicMode()
@@ -54,8 +62,10 @@ Toggles the **cinematic bars** for all alive players.
 ### Parameters
 - `toggle:boolean` - Obvious, yeah? _(Default: true)_
 
-**Example:**
-`Lib.Script:CinematicMode(true)`
+**Example:**<br>
+```
+Lib.Script:CinematicMode(true)
+```
 <br><sub>Enables the cinematic mode.</sub>
 
 ## :Alert()
@@ -68,8 +78,10 @@ Sends an **Alert** to the selected players.
 - `lifetime:number` - The time the alert is visible on screen. _(Default: 3s)_
 - `lifeBar:boolean` - Toggles if the life bar is displayed on the alert. _(Default: false)_
 
-**Example:**
-`Lib.Script:Alert("all", "Hello World!", Color3.new(1, 0, 0), 5, true)`
+**Example:**<br>
+```
+Lib.Script:Alert("all", "Hello World!", Color3.new(1, 0, 0), 5, true)
+```
 <br><sub>This sends an alert to all alive players that says "Hello World!" in a red font for 5 seconds, having a life bar.</sub>
 
 ## :End()
