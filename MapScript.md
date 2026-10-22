@@ -14,8 +14,8 @@ The **model** of the map, allowing for easy access to **contents**.
 An array of functions that activate when the corresponding [Button](Buttons) is pressed.
 
 **Example:**
-`Lib.ButtonFuncs[3] = function(players)`
-<br><sub>This function will run when _Button3 is pressed.</sub>
+```Lib.ButtonFuncs[3] = function(players)```
+<sub>This function will run when _Button3 is pressed.</sub>
 
 # Lib.Script (Methods)
 A **module** that contains every essential for map makers. Any parameters are in order.
