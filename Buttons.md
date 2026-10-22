@@ -1,4 +1,4 @@
-**Buttons** are the main way to progress through a map.
+**Buttons** are the main way to progress through a map. The Exit remains **closed** until all Buttons are pressed.
 
 In order for an object to be classified as a Button, the button must be a **Model**, and there _**must**_ be two parts inside called **Light** and **Hitbox**. The Button must have the prefix of `_Button`, followed by the ID.
 
@@ -45,11 +45,11 @@ The affected part(s) will have the **Transparency** set to 0, and **CanCollide**
 The affected part(s) will be **destroyed**.
 
 ## _Fall#
-The affected part(s) will have **Anchored** set to false, and **CanCollide** set to false as well. These get destroyed after **5** seconds.
+The affected part(s) will have **Anchored** and **CanCollide** set to false. The affected will get destroyed after **5** seconds.
 
 ## _Sound#
 _**[This tag MUST be a Sound object!]**_<br>
-Plays a sound.
+Plays the sound object.
 
 ## _Delay
 This can be inserted into **any** above tag. This sets an additional **delay** for when the tag will be **activated**.
