@@ -70,7 +70,7 @@ Lib.Script:CinematicMode(true)
 <sub>Enables the cinematic mode.</sub>
 
 ## :Alert()
-Sends an **Alert** to the selected players. _(Argument 1 is ignored in ClientScript)_
+Sends an **Alert** to the selected players. _(Argument 1 is ignored in ClientScript, as it only sends to the current Client.)_
 
 ### Parameters
 - `targets:array` - The targets of the alert. Can be set to "all" to send the alert to all alive players.
