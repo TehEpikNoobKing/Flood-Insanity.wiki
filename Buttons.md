@@ -7,7 +7,7 @@ Buttons are always in sequential order. _(`_Button1`, `_Button2`, `_Button3`, an
 # States
 Buttons can be in multiple states.
 
-- **Inactive** - The Button has **not** active. _(Yellow light)_
+- **Inactive** - The Button has **not** been active. _(Yellow light)_
 - **Active** - The Button is currently **active**. _(Green light)_
 - **ActiveGroup** - The Button is active, and is a **group**. _(Blue light)_
 - **ActiveHold** - The Button is active, and is a **hold**. _(Orange light)_
