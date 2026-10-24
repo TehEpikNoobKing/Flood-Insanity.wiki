@@ -1,4 +1,4 @@
-**_MapScript** is how maps can be transformed and modified in more advanced ways, such as moving parts, changing Liquid states, and more. This can be paired with **_LocalScript**, which is run on the client.
+**_MapScript** is how maps can be transformed and modified in more advanced ways, such as moving parts, changing Liquid states, and more. This can be paired with **_ClientScript**, a LocalScript which is run on the client.
 
 # Lib
 **Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit](). This is usually accessed by `workspace.GetLib:Invoke()` (**_MapScript**) or `workspace.GetRLib:InvokeServer()` (**_LocalScript**)
@@ -42,6 +42,7 @@ Lib.Script:MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)
 <sub>This moves `Part1` 20 studs on the Y axis in 2 seconds _(10 studs/s)_ on the global axis.</sub>
 
 ## :SetLiquidState()
+**[This function is ignored in _ClientScript.]**
 Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 
 ### Parameters
