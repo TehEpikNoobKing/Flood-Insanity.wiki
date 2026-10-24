@@ -32,7 +32,7 @@ Similar to **CreatorIDs**, but a list of user IDs that are _privileged_ to playt
 The maximum time allocated to a map in seconds. There is no minimum or maximum value. Try to aim for how long it takes **you** to complete the map _+5-20s_, depending on the difficulty and skill level required.
 
 # Lighting
-The Lighting folder containing information about the **atmosphere**. Lighting **effects** can also be parented to this folder. Any Lighting property can be put into this folder as attributes. _(e.g. `Lighting_FogColor`)_
+The **Lighting** folder containing information about the **atmosphere**. Lighting **effects** can also be parented to this folder. Any Lighting property can be put into this folder as attributes. _(e.g. `Lighting_FogColor`)_
 
 # Music
 Controls the music playing throughout the map. Sound **effects** can be parented to this folder.
