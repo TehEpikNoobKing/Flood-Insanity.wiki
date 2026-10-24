@@ -1,7 +1,7 @@
 **_MapScript** is how maps can be transformed and modified in more advanced ways, such as moving parts, changing Liquid states, and more. This can be paired with **_ClientScript**, a LocalScript which is run on the client.
 
 # Lib
-**Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit](). This is usually accessed by `workspace.GetLib:Invoke()` (**_MapScript**) or `workspace.GetRLib:InvokeServer()` (**_LocalScript**)
+**Lib** is the main prefix that accesses the general library in any **MapScript**. This should be included in the **MapScript** inside the [map kit](). This is usually accessed by `workspace.GetLib:Invoke()` (**_MapScript**) or `workspace.GetRLib:InvokeServer()` (**_ClientScript**)
 
 ## Lib.Map
 The **model** of the map, allowing for easy access to **contents**.
@@ -42,7 +42,7 @@ Lib.Script:MoveLiquid(Lib.Map.Part1, Vector3.new(0, 20, 0), 2, false)
 <sub>This moves `Part1` 20 studs on the Y axis in 2 seconds _(10 studs/s)_ on the global axis.</sub>
 
 ## :SetLiquidState()
-**[This function is ignored in _ClientScript.]**
+**[!] This function is _ignored_ in _ClientScript.<br><br>**
 Changes the given Liquid's state to either 'water', 'acid', or 'lava'.
 
 ### Parameters
@@ -58,10 +58,10 @@ Lib.Script:SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)
 <sub>This will set `_Liquid1`'s state to lava, with the default red color in 2 seconds.</sub>
 
 ## :CinematicMode()
-Toggles the **cinematic bars** for all alive players.
+Toggles the **cinematic bars** for all alive players. _(Current Client for ClientScript)
 
 ### Parameters
-- `toggle:boolean` - Obvious, yeah? _(Default: true)_
+- `toggle:boolean` - Toggles cinematic mode. _(Default: true)_
 
 **Example:**<br>
 ```
@@ -70,7 +70,7 @@ Lib.Script:CinematicMode(true)
 <sub>Enables the cinematic mode.</sub>
 
 ## :Alert()
-Sends an **Alert** to the selected players.
+Sends an **Alert** to the selected players. _(Argument 1 is ignored in ClientScript)_
 
 ### Parameters
 - `targets:array` - The targets of the alert. Can be set to "all" to send the alert to all alive players.
@@ -86,12 +86,14 @@ Lib.Script:Alert("all", "Hello World!", Color3.new(1, 0, 0), 5, true)
 <sub>This sends an alert to all alive players that says "Hello World!" in a red font for 5 seconds, having a life bar.</sub>
 
 ## :End()
+**[!] This function is _ignored_ in _ClientScript.<br><br>**
 Instantly ends the round.
 
 ### Parameters
 - `survive:boolean` - Toggles if the round ending should count as 'survivals'.
 
 ## :GetAlive()
+**[!] This function is _ignored_ in _ClientScript.<br><br>**
 Returns an array consisting of all players that are alive.
 
 ### Returns
@@ -115,7 +117,7 @@ Returns if the button with the given ID is activated.
 Fires when the round ends, either from death or survival.
 
 ## .OnSurvive
-Fires when a player survives the map.
+Fires when a player survives the map. _(Current Client only for ClientScript, no parameters given.)_
 
 ### Parameters
 - `Player` - The player object who has survived.
