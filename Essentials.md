@@ -1,4 +1,4 @@
-All the _**essential**_ mechanics and objects that **Flood Insanity** needs to let a map run.
+All the _**essential**_ mechanics and objects that **Flood Insanity** needs to let a map run. `(ThumbnailCamera is optional, however)`
 
 # _Spawn
 The part where players spawn on the map. It is recommended to be **12x1x12** in size, although any size is permitted. There can only be _**ONE**_.
