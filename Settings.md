@@ -35,9 +35,9 @@ The maximum time allocated to a map in seconds. There is no minimum or maximum v
 The **Lighting** folder containing information about the **atmosphere**. Lighting **effects** can also be parented to this folder. Any Lighting property can be put into this folder as attributes. _(e.g. `Lighting_FogColor`)_
 
 # Music
-Controls the music playing throughout the map. Sound **effects** can be parented to this folder.
+The **Music** folder contains attributes that controls the music playing throughout the map. Sound **effects** can be parented to this folder.
 
-## SoundID
+## Music_SoundID
 `Attribute: number`<br>
 Controls the **sound ID** the BGM is assigned.
 
@@ -61,6 +61,22 @@ Controls the **player** and certain agility actions.
 
 Disabled mechanics are displayed underneath the **time bar**.
 
-## AirDivingEnabled
+## Player_AirDiving
 `Attribute: boolean`<br>
 Controls if the **air diving** mechanic is enabled.
+
+## Player_Sliding
+`Attribute: boolean`<br>
+Controls if the **sliding** mechanic is enabled.
+
+## Player_FastClimb
+`Attribute: boolean`<br>
+Controls if the **fast climbing** mechanic is enabled.
+
+## Player_WalkSpeed
+`Attribute: number`<br>
+Controls the initial `WalkSpeed` of each player character.
+
+## Player_JumpPower
+`Attribute: number`<br>
+Controls the initial `JumpPower` of each player character.
