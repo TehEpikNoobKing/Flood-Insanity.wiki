@@ -58,7 +58,7 @@ Lib.Script:SetLiquidState(Lib.Map._Liquid1, "lava", nil, 2)
 <sub>This will set `_Liquid1`'s state to lava, with the default red color in 2 seconds.</sub>
 
 ## :CinematicMode()
-Toggles the **cinematic bars** for all alive players. _(Current Client for ClientScript)
+Toggles the **cinematic bars** for all alive players. _(Current Client for ClientScript)_
 
 ### Parameters
 - `toggle:boolean` - Toggles cinematic mode. _(Default: true)_
