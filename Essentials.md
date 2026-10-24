@@ -10,4 +10,4 @@ The region where the players **survive** the map. There can be **multiple Exits*
 Parts that block off the **Exit** when players survive. Must also be `CanCollide` **false**.
 
 # ThumbnailCamera
-A part where the camera is placed during the _loading screen_, having a small swaying animation in-game.
+A part where the camera is placed during the **loading screen**, having a small swaying animation in-game.
