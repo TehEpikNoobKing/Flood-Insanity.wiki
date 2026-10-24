@@ -12,7 +12,7 @@ The _state_ of the Liquid, either "**water**", "**acid**", or "**lava**". Inputt
 
 # Liquid_NoSwim
 `Attribute: boolean`<br>
-Toggles if a Liquid is considered as "_No Swim_". If a Liquid is in this state, the player does **not** swim, instead being allowed to walk, jump, and use other agility freely.
+Toggles if a Liquid is considered as "_No Swim_". If a Liquid is in this state, the player does **not** swim while being submerged, instead being allowed to walk, jump, and use other agility freely.
 
 # Liquid_NoEffects
 `Attribute: boolean`<br>
