@@ -24,7 +24,7 @@ end
 <sub>This function will set `Part1's` color to yellow when `_Button3` is pressed.</sub>
 
 # Lib.Script (Methods)
-A **module** that contains every essential for map makers. Any parameters are in order.
+A **module** that contains convenient functions for map makers. Any parameters are in order.
 
 ## :MoveLiquid()
 **Translates** the given part. Works for **any** part, despite the name.
@@ -90,7 +90,7 @@ Lib.Script:Alert("all", "Hello World!", Color3.new(1, 0, 0), 5, true)
 Instantly ends the round.
 
 ### Parameters
-- `survive:boolean` - Toggles if the round ending should count as 'survivals'.
+- `survive:boolean` - Toggles if the round ending should count as survivals.
 
 ## :GetAlive()
 **[!] This function is _ignored_ in _ClientScript.<br><br>**
